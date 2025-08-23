@@ -14,7 +14,8 @@ const numberArray2: Array<number> = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 
 
 const words: string[] = ['Hello World!', 'Typescript'];
 
-const contact: [string, number] = ['vladilen', 123548462]
+const contact: [string, number, number] = ['vladilen', 123548462, 2525];
+console.log(contact);
 
 let variable: any = 42
 
@@ -41,3 +42,5 @@ const login: Login = 'admin'
 type ID = string | number;
 const id1:ID = 1234;
 const id2:ID = '1234';
+
+type SomeType = string | null | undefined;
